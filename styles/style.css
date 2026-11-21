@@ -117,3 +117,7 @@
 #Content [data-pagename] {
     display: none;
 }
+
+#TextCentered {
+    position: relative;
+}

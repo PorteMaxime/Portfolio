@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+
+<html> <!-- lang="en" -->
+  	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>Portfolio Maxime Porte</title>
+
+    	<link rel="stylesheet" href="styles/colorThemes.css">
+		<link rel="stylesheet" href="styles/style.css">
+		
+		<script src="scripts/jquery-4.0.0.min.js"></script>
+		<script src="scripts/script.js" defer></script>
+		
+	</head>
+	<body class="light-theme">
+		<div id="TopMenu">
+			<div id="TopMenuLeft">
+				<div id="TopMenuPages">
+					<button data-topage="about" data-language="en">About me</button>
+					<button data-topage="about" data-language="fr">À propos</button>
+
+					<button data-topage="projects" data-language="en">My projects</button>
+					<button data-topage="projects" data-language="fr">Mes projets</button>
+
+					<button data-topage="contact" data-language="en">Contact me</button>
+					<button data-topage="contact" data-language="fr">Me contacter</button>
+				</div>
+			</div>
+
+			<div id="TopMenuRight">
+				<div id="TopMenuLanguage">
+					<div>
+						<p data-language="en">Language :</p>
+						<p data-language="fr">Langue :</p>
+					</div>
+					<select data-languageselector>
+						<option value="en">English</option>
+						<option value="fr">Français</option>
+					</select>
+				</div>
+
+				<button id="ThemeButton" aria-label="Switch theme">
+					<img src="res/ico/moon-regular-full.svg" alt="">
+				</button>
+			</div>
+		</div>
+
+		<div id="Content">
+			<div data-pagename="page1">
+				
+				<h1 data-language="fr" id="TextCentered">Bonjour !</h1>
+
+				<p data-language="fr">Je suis Maxime Porte,</p>
+				<p data-language="fr">Étudiant dans école de programmation orientée jeux vidéos.</p>
+
+				<h2 data-language="fr">Mon parcours</h2>
+
+
+			</div>
+	
+			<div data-pagename="page2">
+				
+				<h1 data-language="en">My projects</h1>
+				<h1 data-language="fr">Mes projets</h1>
+				
+			</div>
+	
+			<div data-pagename="contact">
+				
+				<h1 data-language="en">Contact me</h1>
+				<h1 data-language="fr">Me contacter</h1>
+				
+				<p data-language="en">You can contact me with XXXXXXXXXXXXXXXXXXXXX TO DO "with" ? :</p>
+				<p data-language="fr">Vous pouvez me contacter via :</p>
+
+			</div>
+		</div>
+
+	</body>
+</html>
