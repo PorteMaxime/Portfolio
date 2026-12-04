@@ -5,28 +5,32 @@
     --light-text: #222222;
     --light-hover: #e0e0e0;
     --light-icon-filter: invert(10%);
+    --light-theme-icon: url("res/ico/sun-regular-full.svg");
 
     --dark-background: #181818;
     --dark-topmenu: #101010;
     --dark-text: #ffffff;
     --dark-hover: #333333;
     --dark-icon-filter: invert(1);
+    --dark-theme-icon: url("res/ico/moon-regular-full.svg");
 }
 
-body.light-theme {
+body[data-theme="light"] {
     --background-color: var(--light-background);
     --topmenu-color: var(--light-topmenu);
     --text-color: var(--light-text);
     --hover-color: var(--light-hover);
     --icon-filter: var(--light-icon-filter);
+    --theme-icon: var(--light-theme-icon);
 }
 
-body.dark-theme {
+body[data-theme="dark"] {
     --background-color: var(--dark-background);
     --topmenu-color: var(--dark-topmenu);
     --text-color: var(--dark-text);
     --hover-color: var(--dark-hover);
     --icon-filter: var(--dark-icon-filter);
+    --theme-icon: var(--dark-theme-icon);
 }
 
 body {
@@ -39,7 +43,11 @@ body {
     color: var(--text-color);
 }
 
-#TopMenu {
+#Navigation {
     background-color: var(--topmenu-color);
     color: var(--text-color);
+}
+
+#ThemeButton img {
+    filter: var(--icon-filter);
 }

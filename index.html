@@ -13,10 +13,10 @@
 		<script src="scripts/script.js" defer></script>
 		
 	</head>
-	<body class="light-theme">
-		<div id="TopMenu">
-			<div id="TopMenuLeft">
-				<div id="TopMenuPages">
+	<body data-theme="light">
+		<div id="Navigation">
+			<div id="NavigationLeft">
+				<div id="NavigationPages">
 					<button data-topage="about" data-language="en">About me</button>
 					<button data-topage="about" data-language="fr">À propos</button>
 
@@ -28,12 +28,13 @@
 				</div>
 			</div>
 
-			<div id="TopMenuRight">
-				<div id="TopMenuLanguage">
+			<div id="NavigationRight">
+				<div id="NavigationLanguage">
 					<div>
 						<p data-language="en">Language :</p>
 						<p data-language="fr">Langue :</p>
 					</div>
+
 					<select data-languageselector>
 						<option value="en">English</option>
 						<option value="fr">Français</option>
@@ -46,8 +47,10 @@
 			</div>
 		</div>
 
+		<div id="NavigationSize"></div>
+
 		<div id="Content">
-			<div data-pagename="page1">
+			<div data-pagename="about">
 				
 				<h1 data-language="fr" id="TextCentered">Bonjour !</h1>
 
@@ -55,11 +58,14 @@
 				<p data-language="fr">Étudiant dans école de programmation orientée jeux vidéos.</p>
 
 				<h2 data-language="fr">Mon parcours</h2>
+				
+				<div id="parcours">
+
 
 
 			</div>
 	
-			<div data-pagename="page2">
+			<div data-pagename="projects">
 				
 				<h1 data-language="en">My projects</h1>
 				<h1 data-language="fr">Mes projets</h1>

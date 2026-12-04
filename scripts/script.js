@@ -1,6 +1,12 @@
 // Constantes
 const baseLanguage = (navigator.language || 'en').startsWith('fr') ? 'fr' : 'en';
 
+const themes = [
+    { name: 'light' },
+    { name: 'dark' },
+];
+let currentThemeIndex = 0;
+
 // Changement de pages
 function InitPageChangeButtons() {
 
@@ -44,31 +50,28 @@ function ChangeLanguage(newLanguage) {
 
 }
 
-// Changement theme clair / sombre
+// Changement theme visuel
 function InitThemeButton() {
 
     $('#ThemeButton').on('click', function () {
 
-        const body = $('body');
-
-        if (body.hasClass('light-theme')) {
-
-            body.removeClass('light-theme').addClass('dark-theme');
-
-            $(this).find('img').attr('src', '../res/ico/sun-regular-full.svg');
-            $(this).attr('aria-label', 'Switch to light theme');
-
-        }
-        else {
-
-            body.removeClass('dark-theme').addClass('light-theme');
-
-            $(this).find('img').attr('src', '../res/ico/moon-regular-full.svg');
-            $(this).attr('aria-label', 'Switch to dark theme');
-
-        }
+        ChangeTheme(currentThemeIndex);
 
     });
+
+}
+
+function ChangeTheme() {
+
+    currentThemeIndex = (currentThemeIndex + 1) % themes.length;
+    const theme = themes[currentThemeIndex];
+
+    $('body').attr('data-theme', theme.name);
+
+    $('#ThemeButton img').attr(
+        'src',
+        getComputedStyle(document.body).getPropertyValue('--theme-icon').trim().replace(/^url\(["']?|["']?\)$/g, '')
+    );
 
 }
 
@@ -79,7 +82,9 @@ $(document).ready( function () {
     InitChangeLanguageButtons(baseLanguage);
     InitThemeButton();
 
+    ChangeTheme(1);
+
     ChangeLanguage(baseLanguage);
-    ShowPage('page1');
+    ShowPage('about');
 
 });
