@@ -85,6 +85,5 @@ $(document).ready( function () {
     ChangeTheme(1);
 
     ChangeLanguage(baseLanguage);
-    ShowPage('about');
-
+    ShowPage('home');
 });

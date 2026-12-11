@@ -11,14 +11,15 @@
 		
 		<script src="scripts/jquery-4.0.0.min.js"></script>
 		<script src="scripts/script.js" defer></script>
+		<script src="scripts/projects.js" defer></script>
 		
 	</head>
 	<body data-theme="light">
 		<div id="Navigation">
 			<div id="NavigationLeft">
 				<div id="NavigationPages">
-					<button data-topage="about" data-language="en">About me</button>
-					<button data-topage="about" data-language="fr">À propos</button>
+					<button data-topage="home" data-language="en">Home</button>
+					<button data-topage="home" data-language="fr">Accueil</button>
 
 					<button data-topage="projects" data-language="en">My projects</button>
 					<button data-topage="projects" data-language="fr">Mes projets</button>
@@ -40,7 +41,11 @@
 						<option value="fr">Français</option>
 					</select>
 				</div>
-
+					
+				<div>
+					<p data-language="en">Theme :</p>
+					<p data-language="fr">Theme :</p>
+				</div>
 				<button id="ThemeButton" aria-label="Switch theme">
 					<img src="res/ico/moon-regular-full.svg" alt="">
 				</button>
@@ -50,18 +55,44 @@
 		<div id="NavigationSize"></div>
 
 		<div id="Content">
-			<div data-pagename="about">
+			<div data-pagename="home">
 				
+				<div id="HomeDiv">
+
+					<div>
+						<img id="head" src="res/PORTE Maxime.jpg" alt="*My head goes here*">
+					</div>
+					<h1>Maxime Porte</h1>
+
+
+				</div>
+
+				<div class="TextSection">
+					<p data-language="en">
+						quack text test hyper super duper verrrrry so much too long so long that it uses a lot of space and then goes to the next line hopefully and also should be justified but I need a even longer text than that to be able to see if it works correctly or not and then I will be very sad because it doesn't work lorem ipsum dolor sit amet something something.
+					</p>
+				</div>
+
+				<h1 data-language="en" id="TextCentered">Hello !</h1>
 				<h1 data-language="fr" id="TextCentered">Bonjour !</h1>
 
-				<p data-language="fr">Je suis Maxime Porte,</p>
-				<p data-language="fr">Étudiant dans école de programmation orientée jeux vidéos.</p>
-
+				<p data-language="en">I'm Maxime Porte.</p>
+				<p data-language="fr">Je suis Maxime Porte.</p>
+				
+				<h2 data-language="en">My background</h2>
 				<h2 data-language="fr">Mon parcours</h2>
 				
 				<div id="parcours">
 
 
+
+				<h2 data-language="fr">Mes Projets</h2>
+
+				<p>Les projets que j'ai rendu publique sont disponibles sur <a id="TextTabLink" href="https://github.com/PorteMaxime" target="_blank">Github</a> ou <a id="TextTabLink" href="https://voxipir.itch.io/" target="_blank">Itch.io</a> !</p>
+
+				<p>Sinon, les projets sont expliqués en détails via l'onglet <a id="TextTabLink" data-topage="projects">"mes projets"</a>.</p>
+
+				<p>Vous pouvez consulter <a id="TextTabLink" href="res/CV Maxime Porte.pdf" target="_blank">mon CV</a></p>
 
 			</div>
 	
@@ -85,8 +116,8 @@
 
 		<footer id="Footer">
 			<div id="FooterLeft">
-				<button data-topage="about" data-language="en">About me</button>
-				<button data-topage="about" data-language="fr">À propos</button>
+				<button data-topage="home" data-language="en">Home</button>
+				<button data-topage="home" data-language="fr">Accueil</button>
 
 				<button data-topage="projects" data-language="en">My projects</button>
 				<button data-topage="projects" data-language="fr">Mes projets</button>
