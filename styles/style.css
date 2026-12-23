@@ -129,7 +129,7 @@ body {
     min-height: 100vh;
 }
 
-#HomeDiv {
+.HomeDiv {
     min-height: calc(100vh - var(--navigation-height));
 
     display: flex;
@@ -153,14 +153,18 @@ body {
     text-align: justify;
 }
 
-#TextTabLink {
+.TextLink {
     color: var(--text-color);
     text-decoration: underline;
 }
 
-#TextTabLink:hover {
+.TextLink:hover {
     opacity: 0.7;
     cursor: pointer;
+}
+
+.TextBig {
+    font-size: 50px;
 }
 
 /* HOME */
