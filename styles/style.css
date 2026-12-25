@@ -173,6 +173,43 @@ body {
     height: 150px;
     border-radius: 100px;
 }
+
+.LeftTrack {
+    display: flex;
+    position: relative;
+}
+
+.LeftLine {
+    width: 3px;
+    flex-shrink: 0;
+    background-color: var(--highlight-color);
+    margin: 30px 20px 25px 20px;
+}
+
+.LeftPoint {
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+    padding-bottom: 15px;
+}
+
+.LeftPoint h3::before {
+    content: "";
+    position: absolute;
+    
+    left: -29px;
+    top: 22px;
+    
+    width: 12px;
+    height: 12px;
+    
+    border-radius: 50%;
+    
+    background-color: var(--highlight-color);
+    border: 2px solid var(--background-color);
+}
+
 /* FOOTER */
 #Footer {
     width: 100%;
