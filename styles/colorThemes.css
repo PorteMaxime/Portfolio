@@ -41,17 +41,3 @@ body {
     background-color: var(--background-color);
     color: var(--text-color);
 }
-
-#Content {
-    background-color: var(--background-color);
-    color: var(--text-color);
-}
-
-#Navigation {
-    background-color: var(--topmenu-color);
-    color: var(--text-color);
-}
-
-#ThemeButton img {
-    filter: var(--icon-filter);
-}

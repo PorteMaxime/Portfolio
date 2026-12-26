@@ -5,6 +5,8 @@
 * {
     box-sizing: border-box;
     font-family: Verdana, Arial, sans-serif;
+
+    transition: 0.2s;
 }
 
 body {
@@ -12,6 +14,30 @@ body {
     min-height: 100vh;
     background-color: var(--background-color);
     color: var(--text-color);
+}
+
+/* Global */
+
+.button {
+    min-width: 120px;
+    min-height: 40px;
+    padding: 10px 20px;
+
+    background-color: transparent;
+    color: var(--text-color);
+
+    border: 1px solid #777;
+    border-radius: 6px;
+
+    font-size: 15px;
+    font-weight: 500;
+
+    cursor: pointer;
+}
+
+.button:hover {
+    background-color: var(--hover-color);
+    border-color: var(--text-color);
 }
 
 /* Navigation */
@@ -29,9 +55,12 @@ body {
 
     padding: 0 25px;
 
-    backdrop-filter: blur(00px);
+    backdrop-filter: blur(5px);
 
     z-index: 1000;
+
+    background-color: color-mix(in srgb, var(--topmenu-color) 80%, transparent);;
+    color: var(--text-color);
 }
 
 #NavigationSize {
@@ -51,35 +80,6 @@ body {
     gap: 10px;
 }
 
-#Navigation button, #Navigation select {
-    min-width: 130px;
-    min-height: 42px;
-
-    padding: 10px 20px;
-
-    background-color: transparent;
-    color: var(--text-color);
-
-    border: 1px solid #777;
-    border-radius: 6px;
-
-    font-size: 15px;
-    font-weight: 500;
-
-    cursor: pointer;
-
-    transition: background-color 0.2s, border-color 0.2s;
-}
-
-#Navigation button:hover, #Navigation select:hover {
-    background-color: var(--hover-color);
-    border-color: var(--text-color);
-}
-
-#Navigation  button:active {
-    background-color: #555;
-}
-
 #NavigationLanguage {
     display: flex;
     align-items: center;
@@ -95,7 +95,7 @@ body {
     color: var(--text-color);
 }
 
-#Navigation #ThemeButton {
+.ThemeButton {
     min-width: 42px;
     width: 42px;
     height: 42px;
@@ -106,7 +106,7 @@ body {
     align-items: center;
 }
 
-#ThemeButton img {
+.ThemeButton img {
     width: 24px;
     height: 24px;
     filter: var(--icon-filter);
@@ -115,7 +115,7 @@ body {
 /* CONTENT */
 #Content {
     width: 100%;
-    padding: 0px 50px;
+    padding: 0px 5%;
 
     background-color: var(--background-color);
     color: var(--text-color);
@@ -123,10 +123,6 @@ body {
 
 #Content [data-pagename] {
     display: none;
-}
-
-#FullScreenDiv {
-    min-height: 100vh;
 }
 
 .HomeDiv {
@@ -138,14 +134,12 @@ body {
     flex-direction: column;
 }
 
-#TextCentered {
+.TextCentered {
     text-align: center;
 }
 
 .TextSection {
-    width: 80%;
-    min-width: 600px;
-    max-width: 1200px;
+    width: 90%;
 
     padding: 25px;
     margin: 0 auto;
@@ -172,6 +166,36 @@ body {
     width: 150px;
     height: 150px;
     border-radius: 100px;
+}
+
+.ProjectInterests {
+    display: flex;
+}
+
+.ProjectInterest {
+    display: flex;
+    flex-direction: column;
+
+    padding: 10px;
+    margin: 15px;
+
+    width: 33%;
+    max-width: 33%;
+    min-height: 150px;
+
+    border: 1px solid var(--text-color);
+    border-radius: 8px;
+
+    background-color: var(--background-color);
+}
+
+.ProjectInterest:hover {
+    background-color: var(--hover-color);
+}
+
+.ProjectInterestButton {
+    align-self: flex-end;
+    margin-top: auto;
 }
 
 .LeftTrack {

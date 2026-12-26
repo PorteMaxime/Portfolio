@@ -53,7 +53,7 @@ function ChangeLanguage(newLanguage) {
 // Changement theme visuel
 function InitThemeButton() {
 
-    $('#ThemeButton').on('click', function () {
+    $('.ThemeButton').on('click', function () {
 
         ChangeTheme(currentThemeIndex);
 
@@ -68,7 +68,7 @@ function ChangeTheme() {
 
     $('body').attr('data-theme', theme.name);
 
-    $('#ThemeButton img').attr(
+    $('.ThemeButton img').attr(
         'src',
         getComputedStyle(document.body).getPropertyValue('--theme-icon').trim().replace(/^url\(["']?|["']?\)$/g, '')
     );

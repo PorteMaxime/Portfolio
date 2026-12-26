@@ -18,14 +18,14 @@
 		<div id="Navigation">
 			<div id="NavigationLeft">
 				<div id="NavigationPages">
-					<button data-topage="home" data-language="en">Home</button>
-					<button data-topage="home" data-language="fr">Accueil</button>
+					<button class="button" data-topage="home" data-language="en">Home</button>
+					<button class="button" data-topage="home" data-language="fr">Accueil</button>
 
-					<button data-topage="projects" data-language="en">My projects</button>
-					<button data-topage="projects" data-language="fr">Mes projets</button>
+					<button class="button" data-topage="projects" data-language="en">My projects</button>
+					<button class="button" data-topage="projects" data-language="fr">Mes projets</button>
 
-					<button data-topage="contact" data-language="en">Contact me</button>
-					<button data-topage="contact" data-language="fr">Me contacter</button>
+					<button class="button" data-topage="contact" data-language="en">Contact me</button>
+					<button class="button" data-topage="contact" data-language="fr">Me contacter</button>
 				</div>
 			</div>
 
@@ -36,7 +36,7 @@
 						<p data-language="fr">Langue :</p>
 					</div>
 
-					<select data-languageselector>
+					<select class="button" data-languageselector>
 						<option value="en">English</option>
 						<option value="fr">Français</option>
 					</select>
@@ -46,7 +46,7 @@
 					<p data-language="en">Theme :</p>
 					<p data-language="fr">Thème :</p>
 				</div>
-				<button id="ThemeButton" aria-label="Switch theme">
+				<button class="button ThemeButton" aria-label="Switch theme">
 					<img src="res/ico/moon-regular-full.svg" alt="">
 				</button>
 			</div>
@@ -85,18 +85,44 @@
 					<h2 data-language="en">My work</h2>
 					<h2 data-language="fr">Travaux réalisés</h2>
 				
-					<p data-language="en">The projects I have made public are available on <a class="TextLink" href="https://github.com/PorteMaxime" target="_blank">Github</a> or <a class="TextLink" href="https://voxipir.itch.io/" target="_blank">Itch.io</a>. Feel free to take a look !</p>
+					<p data-language="en">The projects I have made public are available on <a class="TextLink" href="https://github.com/PorteMaxime" target="_blank">GitHub</a> or <a class="TextLink" href="https://voxipir.itch.io/" target="_blank">Itch.io</a>. Feel free to take a look !</p>
 					<p data-language="en">Otherwise, some of them are explained in detail in the <a class="TextLink" data-topage="projects">"my projects"</a> tab.</p>
 					<p data-language="en">And <a class="TextLink" href="res/CV Maxime Porte.pdf" target="_blank">my CV</a> <- is right here.</p>
-
+					
+					<p data-language="fr">Les projets que j'ai rendu publique ou auxquels j'ai participé sont disponibles sur <a class="TextLink" href="https://github.com/PorteMaxime" target="_blank">GitHub</a> ou <a class="TextLink" href="https://voxipir.itch.io/" target="_blank">Itch.io</a>. N'hésitez pas à y jeter un coup d'œil !</p>
 					<p data-language="fr">Sinon, certains d'entre eux sont expliqués en détails dans l'onglet <a class="TextLink" data-topage="projects">"mes projets"</a>.</p>
 					<p data-language="fr">Et <a class="TextLink" href="res/CV Maxime Porte.pdf" target="_blank">mon CV</a> <- est juste ici .</p>
 				
-					<h3 data-language="fr">Travaux notables :</h3>
+					<p data-language="fr">Voici quelques projets pour lesquels j'ai un intérêt particulier :</p>
 
-					<div>
+					<div class="ProjectInterests">
+
+						<div class="ProjectInterest">
+
+							
+							<button class="button ProjectInterestButton" data-project="a">
+								Go to details
+							</button>
+
+						</div>
+
+						<div class="ProjectInterest">
 
 
+
+							<button class="button ProjectInterestButton" data-project="b">
+								Go to details
+							</button>
+							
+						</div>
+
+						<div class="ProjectInterest">
+
+							<button class="button ProjectInterestButton" data-project="c">
+								Go to details
+							</button>
+							
+						</div>
 
 					</div>
 
